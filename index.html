@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario's Pizza | Tradición y Sabor Artesanal desde 1998</title>
+    <meta name="description" content="Pizzas artesanales con borde relleno de queso en Laureles, Medellín. 30 min o es gratis a domicilio y 15 min en mesa.">
+
+    <link rel="canonical" href="https://mario-s-pizza-omega.vercel.app/index.html">
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Mario's Pizza">
+    <meta property="og:url" content="https://mario-s-pizza-omega.vercel.app/index.html">
+    <meta property="og:title" content="Mario's Pizza | Tradición y Sabor Artesanal desde 1998">
+    <meta property="og:description" content="Pizzas artesanales con borde relleno de queso en Laureles, Medellín. 30 min o es gratis a domicilio y 15 min en mesa.">
+    <meta property="og:image" content="https://mario-s-pizza-omega.vercel.app/assets/mario_pizza_vista_previa.webp">
+    <meta property="og:image:secure_url" content="https://mario-s-pizza-omega.vercel.app/assets/mario_pizza_vista_previa.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mario's Pizza - Tradición y Sabor Artesanal desde 1998">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mario's Pizza | Tradición y Sabor Artesanal desde 1998">
+    <meta name="twitter:description" content="Pizzas artesanales con borde relleno de queso en Laureles, Medellín. 30 min o es gratis a domicilio y 15 min en mesa.">
+    <meta name="twitter:image" content="https://mario-s-pizza-omega.vercel.app/assets/mario_pizza_vista_previa.webp">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter, Space Mono & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Favicon / Logo en la pestaña del navegador -->
+    <link rel="icon" type="image/png" href="assets/logos/logo-marios-pizza.png">
+    <link rel="apple-touch-icon" href="assets/logos/logo-marios-pizza.png">
+    <!-- Font Awesome para iconografía limpia -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script src="js/tailwind.config.js"></script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="pt-20 font-sans antialiased bg-[#F8F7F3] text-[#1A1412] selection:bg-[#F20707] selection:text-[#F8F7F3]">
+
+    <!-- Barra de progreso de lectura en Scroll -->
+    <div id="scroll-progress" class="fixed top-0 left-0 h-1 bg-gradient-to-r from-[#F20707] via-[#F2B705] to-[#F20707] z-50 transition-all duration-150" style="width: 0%;"></div>
+
+    <!-- Navegación Principal -->
+    <header class="fixed top-0 left-0 right-0 z-40 bg-[#F8F7F3]/95 backdrop-blur-md border-b border-[#F2B705]/50 shadow-[0_1px_2px_0_rgb(0_0_0/0.05)] transition-all duration-300" id="main-header">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo y Marca -->
+                <a href="index.html" class="flex items-center gap-3 text-left group focus:outline-none">
+                    <div class="w-12 h-12 rounded-full bg-[#F8F7F3] border-2 border-[#F2B705] flex items-center justify-center shadow-md group-hover:rotate-12 transition-transform duration-300 overflow-hidden">
+                        <img 
+                            src="assets/logos/logo-marios-pizza.png" 
+                            alt="Logo Mario's Pizza" 
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null; this.src='https://placehold.co/100x100/F8F7F3/F20707?text=MP';"
+                        >
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-xl tracking-tight text-[#F20707] block leading-none">MARIO'S PIZZA</span>
+                        <span class="font-mono text-[11px] uppercase tracking-widest text-[#1A1412]/70">Laureles • Desde 1998</span>
+                    </div>
+                </a>
+
+                <!-- Enlaces de Navegación Desktop -->
+                <nav class="hidden md:flex items-center gap-1 lg:gap-2 bg-[#F2B705]/20 p-1.5 rounded-full border border-[#F2B705]/50">
+                    <a href="index.html" data-nav="inicio" aria-current="page" class="nav-link px-4 py-2 rounded-full text-sm font-semibold transition-all bg-[#F20707] text-[#F8F7F3] shadow-sm">Inicio</a>
+                    <a href="menu.html" data-nav="menu" class="nav-link px-4 py-2 rounded-full text-sm font-semibold text-[#1A1412] hover:bg-[#F2B705]/35 transition-all">Menú & Promos</a>
+                    <a href="nosotros.html" data-nav="nosotros" class="nav-link px-4 py-2 rounded-full text-sm font-semibold text-[#1A1412] hover:bg-[#F2B705]/35 transition-all">Nosotros</a>
+                    <a href="reservas.html" data-nav="reservas" class="nav-link px-4 py-2 rounded-full text-sm font-semibold text-[#1A1412] hover:bg-[#F2B705]/35 transition-all">Reservas & Eventos</a>
+                    <a href="contacto.html" data-nav="contacto" class="nav-link px-4 py-2 rounded-full text-sm font-semibold text-[#1A1412] hover:bg-[#F2B705]/35 transition-all">Contacto - PQRS</a>
+                </nav>
+
+                <!-- Botones de Acción (Carrito + Menú Móvil) -->
+                <div class="flex items-center gap-3">
+                    <button onclick="toggleCartDrawer(true)" class="btn-mario flex items-center gap-2.5 bg-[#F2B705]/20 text-[#1A1412] border border-[#F2B705]/50 px-4 py-2.5 rounded-full font-display font-bold text-sm shadow-md hover:bg-[#F20707] hover:text-[#F8F7F3] group">
+                        <i class="fa-solid fa-bag-shopping text-[#F20707] group-hover:text-[#F8F7F3] transition-colors"></i>
+                        <span class="hidden sm:inline">Tu Pedido</span>
+                        <span id="cart-badge" class="bg-[#F20707] text-[#F8F7F3] group-hover:bg-[#F8F7F3] group-hover:text-[#F20707] font-mono text-xs font-bold px-2 py-0.5 rounded-full transition-colors">0</span>
+                    </button>
+
+                    <!-- Botón Hamburguesa Móvil -->
+                    <button onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-xl bg-[#F2B705]/25 text-[#1A1412] hover:bg-[#F2B705]/45 transition-colors" aria-label="Abrir menú">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-[#F8F7F3] border-b border-[#F2B705]/50 px-4 pt-2 pb-5 space-y-2 shadow-xl">
+            <a href="index.html" class="w-full text-left px-4 py-3 rounded-xl font-bold bg-[#F20707] text-[#F8F7F3] flex items-center justify-between">
+                <span>Inicio</span> <i class="fa-solid fa-chevron-right text-xs text-[#F8F7F3]"></i>
+            </a>
+            <a href="menu.html" class="w-full text-left px-4 py-3 rounded-xl font-bold text-[#1A1412] hover:bg-[#F2B705]/25 flex items-center justify-between">
+                <span>Menú & Promociones</span> <i class="fa-solid fa-chevron-right text-xs text-[#F20707]"></i>
+            </a>
+            <a href="nosotros.html" class="w-full text-left px-4 py-3 rounded-xl font-bold text-[#1A1412] hover:bg-[#F2B705]/25 flex items-center justify-between">
+                <span>Nuestra Historia & Galería</span> <i class="fa-solid fa-chevron-right text-xs text-[#F20707]"></i>
+            </a>
+            <a href="reservas.html" class="w-full text-left px-4 py-3 rounded-xl font-bold text-[#1A1412] hover:bg-[#F2B705]/25 flex items-center justify-between">
+                <span>Reservar Mesa & Cotizar Eventos</span> <i class="fa-solid fa-chevron-right text-xs text-[#F20707]"></i>
+            </a>
+            <a href="contacto.html" class="w-full text-left px-4 py-3 rounded-xl font-bold text-[#1A1412] hover:bg-[#F2B705]/25 flex items-center justify-between">
+                <span>Contacto - PQRS</span> <i class="fa-solid fa-chevron-right text-xs text-[#F20707]"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         PÁGINA 1: INICIO (HERO LUMINOSO + PROMOS + HORNO + FAQ)
+    ====================================================================== -->
+    <main id="page-inicio" class="page-section">
+        <!-- HERO INTERACTIVO: Fondo Marfil #F8F7F3 con acentos Rojo #F20707 y Amarillo #F2B705 -->
+        <section class="relative bg-gradient-to-br from-[#F8F7F3] via-[#F2B705]/15 to-[#F2B705]/30 text-[#1A1412] overflow-hidden py-12 lg:py-20 border-b border-[#F2B705]/45">
+            <!-- Textura sutil de puntos amarillos -->
+            <div class="absolute inset-0 opacity-30 pointer-events-none" style="background-image: radial-gradient(#F2B705 1.25px, transparent 1.25px); background-size: 28px 28px;"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="flex flex-col lg:grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                    
+                    <!-- Columna Izquierda: Información Dinámica de la Pizza Estrella -->
+                    <div class="contents lg:block lg:col-span-6 lg:space-y-6">
+                        <!-- 1a: Contador, badge, título, descripción y chips -->
+                        <div class="order-1 lg:order-none w-full space-y-6">
+                            <div class="flex items-center gap-3">
+                                <span id="hero-index" class="font-mono text-[#F20707] font-bold text-sm tracking-widest">01 — 03</span>
+                                <span class="h-px w-10 bg-[#F2B705]"></span>
+                                <span class="bg-[#F2B705]/25 text-[#1A1412] border border-[#F2B705] px-3 py-1 rounded-full font-mono text-xs font-bold uppercase">
+                                    <i class="fa-solid fa-fire mr-1 text-[#F20707]"></i> Top Ventas Laureles
+                                </span>
+                            </div>
+
+                            <h1 id="hero-title" class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight text-[#1A1412] leading-[1.05] transition-all duration-300">
+                                Fiesta Roja
+                            </h1>
+
+                            <p id="hero-desc" class="text-[#1A1412]/80 text-base sm:text-lg max-w-xl leading-relaxed">
+                                Nuestra clásica de pepperoni madurado sobre masa delgada, extra crujiente y borde relleno de queso mozzarella fundido.
+                            </p>
+
+                            <!-- Chips de Ingredientes -->
+                            <div id="hero-tags" class="flex flex-wrap gap-2 pt-1">
+                                <span class="px-3 py-1.5 rounded-lg bg-[#F2B705]/20 border border-[#F2B705] font-mono text-xs font-bold uppercase tracking-wider text-[#1A1412]">Pepperoni Premium</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-[#F8F7F3] border border-[#F2B705]/60 font-mono text-xs uppercase tracking-wider text-[#1A1412]">Doble Queso</span>
+                                <span class="px-3 py-1.5 rounded-lg bg-[#F8F7F3] border border-[#F2B705]/60 font-mono text-xs uppercase tracking-wider text-[#1A1412]">Borde Relleno</span>
+                            </div>
+                        </div>
+
+                        <!-- 4a: Botones de Acción Alineados -->
+                        <div class="order-4 lg:order-none w-full flex flex-col-reverse sm:flex-row flex-wrap items-stretch sm:items-center gap-4 pt-1 lg:pt-3">
+                            
+                            <a href="menu.html" class="px-7 py-4 rounded-2xl bg-[#F8F7F3] border-2 border-[#F2B705] text-[#1A1412] hover:bg-[#F2B705]/20 font-display font-bold text-base flex items-center justify-center transition-all">
+                                Ver Carta Completa
+                            </a>
+                            
+                            <button onclick="orderHeroPizza()" class="btn-mario bg-[#F20707] hover:bg-[#F2B705] hover:text-[#1A1412] text-[#F8F7F3] font-display font-bold px-7 py-4 rounded-2xl text-base shadow-xl flex items-center justify-center gap-3">
+                                <span>Personalizar y Pedir</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                            
+                        </div>
+
+                        <!-- 3a: Controles del Carrusel Giratorio -->
+                        <div class="order-3 lg:order-none w-full flex items-center gap-3 pt-1 lg:pt-4">
+                            <button onclick="prevHeroSlide()" class="w-11 h-11 shrink-0 rounded-full bg-[#F8F7F3] border-2 border-[#F2B705] flex items-center justify-center text-[#1A1412] hover:-translate-y-0.5 hover:scale-105 hover:bg-[#F2B705] hover:border-[#F2B705] hover:text-[#1A1412] hover:shadow-lg transition-all duration-200 shadow-[0_1px_2px_0_rgb(0_0_0/0.05)] cursor-pointer" aria-label="Pizza anterior">
+                                <i class="fa-solid fa-chevron-left"></i>
+                            </button>
+                            <button onclick="nextHeroSlide()" class="w-11 h-11 shrink-0 rounded-full bg-[#F8F7F3] border-2 border-[#F2B705] flex items-center justify-center text-[#1A1412] hover:-translate-y-0.5 hover:scale-105 hover:bg-[#F2B705] hover:border-[#F2B705] hover:text-[#1A1412] hover:shadow-lg transition-all duration-200 shadow-[0_1px_2px_0_rgb(0_0_0/0.05)] cursor-pointer" aria-label="Siguiente pizza">
+                                <i class="fa-solid fa-chevron-right"></i>
+                            </button>
+                            <span class="font-mono text-xs text-[#1A1412]/70 ml-2">Gira la carta para explorar nuestras favoritas</span>
+                        </div>
+                    </div>
+
+                    <!-- 2a: Contenedor Principal de la Pizza Activa -->
+                    <div class="order-2 lg:order-none lg:col-span-6 flex justify-center items-center py-2 lg:py-0">
+                        <div class="relative w-72 h-72 sm:w-[420px] sm:h-[420px] rounded-full border-2 border-[#F2B705] shadow-2xl flex items-center justify-center">
+                            <div class="w-full h-full rounded-full overflow-hidden flex items-center justify-center">
+                                <img id="hero-pizza-img" src="assets/images/1. Fiesta Roja.png" alt="Pizza artesanal Mario's Pizza" class="w-full h-full object-cover pizza-transition pizza-spin-idle">
+                            </div>
+                            <!-- Etiqueta flotante de promesa de entrega -->
+                            <div class="absolute -bottom-3 -left-2 sm:left-4 bg-[#F8F7F3] text-[#1A1412] px-4 py-2.5 rounded-2xl shadow-xl border-2 border-[#F2B705] flex items-center gap-2.5">
+                                <div class="w-8 h-8 rounded-full bg-[#F20707] text-[#F8F7F3] flex items-center justify-center font-bold text-sm">
+                                    <i class="fa-solid fa-bolt"></i>
+                                </div>
+                                <div>
+                                    <p class="font-display font-extrabold text-xs leading-tight text-[#1A1412]">30 MIN O ES GRATIS</p>
+                                    <p class="font-mono text-[10px] text-[#1A1412]/75">15 min en mesa • Pide y Paga</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROMOCIONES MÁS SOLICITADAS -->
+        <section class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4 reveal">
+                <div>
+                    
+                    <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-[#1A1412] mt-3">Promociones de la Casa</h2>
+                </div>
+                <p class="text-[#1A1412]/80 max-w-md text-sm sm:text-base">
+                    Diseñadas para compartir en pareja, en familia o armar la fiesta en Laureles. ¡Elige el sabor de tu pizza al agregar!
+                </p>
+            </div>
+
+            <div id="promos-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Se renderiza dinámicamente desde JS -->
+            </div>
+        </section>
+
+        <!-- SECCIÓN SENSORIAL: EL HORNO & NUESTRO SECRETO (Paleta Roja #F20707 + Amarillo #F2B705 + Marfil #F8F7F3) -->
+        <section class="bg-[#F2B705]/15 text-[#1A1412] py-20 lg:py-28 relative overflow-hidden border-t border-[#F2B705]/45">
+            <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(#F2B705 1.5px, transparent 1.5px); background-size: 32px 32px;"></div>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div class="lg:col-span-6 space-y-6 reveal">
+                        <span class="inline-block font-mono text-xs uppercase tracking-widest bg-[#F2B705] text-[#1A1412] px-3.5 py-1.5 rounded-full font-bold">EL SECRETO DESDE 1998</span>
+                        <h2 class="font-display font-extrabold text-4xl sm:text-6xl text-[#1A1412] leading-tight">
+                            Masa delgada, crocante y borde relleno.
+                        </h2>
+                        <p class="text-[#1A1412]/85 text-base sm:text-lg leading-relaxed">
+                            Horneamos cada pizza al momento con ingredientes frescos seleccionados. En nuestro local disfrutas tu pedido en <strong>15 minutos directo en mesa</strong>, y si pides a domicilio en Laureles y alrededores, <strong>llegamos en menos de 30 minutos o es gratis</strong>.
+                        </p>
+                        <div class="grid grid-cols-3 gap-4 pt-5 border-t border-[#F2B705]/50">
+                            <div>
+                                <span class="font-display font-extrabold text-3xl text-[#F20707] block">+28</span>
+                                <span class="font-mono text-xs text-[#1A1412]/80">Años de tradición</span>
+                            </div>
+                            <div>
+                                <span class="font-display font-extrabold text-3xl text-[#1A1412] block">15 min</span>
+                                <span class="font-mono text-xs text-[#1A1412]/80">Servicio en mesa</span>
+                            </div>
+                            <div>
+                                <span class="font-display font-extrabold text-3xl text-[#F20707] block">31</span>
+                                <span class="font-mono text-xs text-[#1A1412]/80">Sabores artesanales</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cápsula incandescente estilo horno artesanal en Amarillo #F2B705 y Rojo #F20707 -->
+                    <div class="lg:col-span-6 w-full flex justify-center items-center relative py-6 reveal">
+                        <div class="relative w-64 h-[296px] sm:w-72 sm:h-[330px] mx-auto flex items-center justify-center">
+                            <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-[#F2B705] via-[#F8F7F3] to-[#F2B705] oven-glow pointer-events-none"></div>
+                            <div class="relative z-10 w-full h-full rounded-full bg-[#F8F7F3] text-[#1A1412] shadow-2xl flex flex-col items-center justify-center text-center px-6 py-8 border-4 border-[#F2B705]">
+                                <i class="fa-solid fa-fire-flame-curved text-5xl text-[#F20707] mb-3.5"></i>
+                                <span class="font-display font-extrabold text-[26px] sm:text-3xl leading-[1.12] tracking-tight text-[#1A1412]">HORNO<br>ARTESANAL</span>
+                                <span class="font-mono text-[13px] sm:text-sm text-[#1A1412]/80 leading-relaxed mt-3 max-w-[215px]">Borde relleno de queso fundido en cada porción</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div> 
+            </div> 
+        </section> 
+
+        <!-- TESTIMONIOS REALES DE CLIENTES -->
+        <section class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#1A1412] bg-[#F2B705]/30 border border-[#F2B705] px-3 py-1.5 rounded-full">Pizza Lovers</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-[#1A1412] mt-3">Lo que dicen nuestros clientes</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-[#F8F7F3] p-7 rounded-3xl border-2 border-[#F2B705]/50 shadow-sm hover:shadow-xl transition-all reveal">
+                    <div class="flex text-[#F2B705] mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-[#1A1412]/85 text-sm leading-relaxed mb-6">
+                        "Llevaba 11 años sin comer la pizza de Mario’s y no me decepcionó. Es la mejor pizza que me he comido y conserva el mismo sabor de cuando era niño. La calidad y consistencia no se comparan."
+                    </p>
+                    <div class="flex items-center gap-3 border-t border-[#F2B705]/40 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-[#F20707] text-[#F8F7F3] font-display font-bold flex items-center justify-center">CM</div>
+                        <div>
+                            <p class="font-display font-bold text-sm text-[#1A1412]">Carlos Mejía</p>
+                            <p class="font-mono text-xs text-[#1A1412]/65">Cliente fiel • Laureles</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#F8F7F3] p-7 rounded-3xl border-2 border-[#F2B705]/50 shadow-sm hover:shadow-xl transition-all reveal">
+                    <div class="flex text-[#F2B705] mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-[#1A1412]/85 text-sm leading-relaxed mb-6">
+                        "Las mejores pizzas de la ciudad, su masa es delgada y crocante, el borde relleno de queso es una locura y tienen excelentes promociones para compartir en familia."
+                    </p>
+                    <div class="flex items-center gap-3 border-t border-[#F2B705]/40 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-[#F2B705] text-[#1A1412] font-display font-bold flex items-center justify-center">LV</div>
+                        <div>
+                            <p class="font-display font-bold text-sm text-[#1A1412]">Laura Valencia</p>
+                            <p class="font-mono text-xs text-[#1A1412]/65">Reseña Verificada</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#F8F7F3] p-7 rounded-3xl border-2 border-[#F2B705]/50 shadow-sm hover:shadow-xl transition-all reveal">
+                    <div class="flex text-[#F2B705] mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-[#1A1412]/85 text-sm leading-relaxed mb-6">
+                        "Es gratificante ir después de tantos años y encontrar los mismos sabores que te atraparon desde la adolescencia. La atención es cálida y el local en Laureles es súper agradable."
+                    </p>
+                    <div class="flex items-center gap-3 border-t border-[#F2B705]/40 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-[#F20707] text-[#F2B705] font-display font-bold flex items-center justify-center">AR</div>
+                        <div>
+                            <p class="font-display font-bold text-sm text-[#1A1412]">Andrés Restrepo</p>
+                            <p class="font-mono text-xs text-[#1A1412]/65">Pizza Lover desde 2008</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREGUNTAS FRECUENTES (FAQ) -->
+        <section class="py-16 bg-[#F2B705]/15 border-t border-[#F2B705]/45">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+                <div class="text-center mb-10">
+                    <span class="font-mono text-xs font-bold uppercase tracking-widest text-[#F20707]">Resolvemos tus dudas</span>
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-[#1A1412] mt-2">Preguntas Frecuentes</h2>
+                </div>
+                <div id="faq-container" class="space-y-3">
+                    <!-- Se llena desde JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =====================================================================
+         MODAL DE PERSONALIZACIÓN DE PIZZA / PROMO
+    ====================================================================== -->
+    <div id="customizer-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-[#1A1412]/60 backdrop-blur-sm p-4 overflow-y-auto">
+        <div class="bg-[#F8F7F3] w-full max-w-xl rounded-3xl shadow-2xl border-2 border-[#F2B705] overflow-hidden my-auto animate-[fadeIn_0.25s_ease]">
+            <!-- Header Modal -->
+            <div class="bg-[#F20707] text-[#F8F7F3] px-6 py-5 flex items-center justify-between">
+                <div>
+                    <span id="modal-item-badge" class="font-mono text-[11px] uppercase tracking-wider text-[#F2B705] font-bold">Personaliza tu Pizza</span>
+                    <h3 id="modal-item-title" class="font-display font-extrabold text-2xl">Nombre del Producto</h3>
+                </div>
+                <button onclick="closeCustomizer()" class="w-9 h-9 rounded-full bg-[#F8F7F3]/20 hover:bg-[#F2B705] hover:text-[#1A1412] flex items-center justify-center text-[#F8F7F3] transition-colors">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Cuerpo Modal -->
+            <div class="p-6 space-y-5 max-h-[75vh] overflow-y-auto">
+                <p id="modal-item-desc" class="text-sm text-[#1A1412]/80"></p>
+
+                <!-- 1. Selección de Tamaño (Solo para pizzas) -->
+                <div id="modal-size-section">
+                    <label class="block font-display font-bold text-xs uppercase text-[#1A1412] mb-2">1. Elige el tamaño (Borde relleno incluido)</label>
+                    <div id="modal-sizes-grid" class="grid grid-cols-2 sm:grid-cols-3 gap-2"></div>
+                </div>
+
+                <!-- 2. Opción Segundo Sabor (Mitad y Mitad) -->
+                <div id="modal-half-section" class="bg-[#F2B705]/20 p-4 rounded-2xl border border-[#F2B705]">
+                    <div class="flex items-center justify-between">
+                        <label for="toggle-second-flavor" class="font-display font-bold text-sm text-[#1A1412] cursor-pointer flex items-center gap-2">
+                            <i class="fa-solid fa-circle-half-stroke text-[#F20707]"></i>
+                            <span>¿Combinar con un 2do sabor? (Mitad y Mitad)</span>
+                        </label>
+                        <input type="checkbox" id="toggle-second-flavor" onchange="toggleSecondFlavorSelect()" class="w-5 h-5 accent-[#F20707] rounded cursor-pointer">
+                    </div>
+                    <div id="second-flavor-wrapper" class="hidden mt-3">
+                        <select id="second-flavor-select" onchange="onSecondFlavorChange()" class="w-full px-3 py-2.5 rounded-xl bg-[#F8F7F3] border-2 border-[#F2B705] text-sm font-medium focus:outline-none focus:border-[#F20707]">
+                            <!-- Opciones llenadas por JS -->
+                        </select>
+                    </div>
+                </div>
+
+                <!-- 3. Quitar Ingredientes -->
+                <div id="modal-remove-section">
+                    <label class="block font-display font-bold text-xs uppercase text-[#1A1412] mb-2">¿Deseas retirar algún ingrediente?</label>
+                    <div id="modal-ingredients-chips" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <!-- 4. Observaciones -->
+                <div>
+                    <label class="block font-display font-bold text-xs uppercase text-[#1A1412] mb-1.5">Observaciones para cocina</label>
+                    <input type="text" id="modal-notes" placeholder="Ej: Bien doradita, salsa BBQ aparte..." class="w-full px-4 py-2.5 rounded-xl bg-[#F8F7F3] border-2 border-[#F2B705]/60 text-sm focus:outline-none focus:border-[#F20707]">
+                </div>
+            </div>
+
+            <!-- Footer Modal con Precio en Tiempo Real -->
+            <div class="bg-[#F8F7F3] px-6 py-4 border-t border-[#F2B705]/50 flex items-center justify-between gap-4">
+                <div>
+                    <span class="block font-mono text-[11px] uppercase text-[#1A1412]/65">Total Ítem</span>
+                    <span id="modal-live-price" class="font-display font-extrabold text-2xl text-[#F20707]">$0</span>
+                </div>
+                <button onclick="confirmAddToCart()" class="btn-mario bg-[#F20707] hover:bg-[#F2B705] hover:text-[#1A1412] text-[#F8F7F3] font-display font-bold px-6 py-3.5 rounded-2xl shadow-lg flex items-center gap-2">
+                    <i class="fa-solid fa-cart-plus"></i>
+                    <span>Agregar al Carrito</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         DRAWER LATERAL DEL CARRITO + CHECKOUT DIRECTO A WHATSAPP
+    ====================================================================== -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+        <!-- Backdrop -->
+        <div onclick="toggleCartDrawer(false)" class="absolute inset-0 bg-[#1A1412]/55 backdrop-blur-[4px]"></div>
+
+        <!-- Panel Derecho -->
+        <aside class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-[#F8F7F3] shadow-2xl flex flex-col border-l-2 border-[#F2B705]">
+            <!-- Header Carrito -->
+            <div class="bg-[#F2B705]/25 text-[#1A1412] px-6 py-5 flex items-center justify-between border-b border-[#F2B705]/60">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-bag-shopping text-[#F20707] text-xl"></i>
+                    <div>
+                        <h3 class="font-display font-extrabold text-lg text-[#1A1412]">Tu Pedido Mario's</h3>
+                        <p class="font-mono text-[11px] text-[#1A1412]/80">Directo a cocina • 30 min o gratis</p>
+                    </div>
+                </div>
+                <button onclick="toggleCartDrawer(false)" class="w-9 h-9 rounded-full bg-[#F20707] hover:bg-[#F2B705] hover:text-[#1A1412] flex items-center justify-center text-[#F8F7F3] transition-colors shadow-sm">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- Lista de Productos + Datos de Envío -->
+            <div class="flex-1 overflow-y-auto p-5 space-y-6">
+                <!-- Ítems agregados -->
+                <div id="cart-items-list" class="space-y-3">
+                    <!-- Renderizado dinámico JS -->
+                </div>
+
+                <!-- Formulario de Entrega y Pago -->
+                <div id="checkout-form-box" class="bg-[#F8F7F3] p-5 rounded-2xl border-2 border-[#F2B705]/60 space-y-4 shadow-[0_1px_2px_0_rgb(0_0_0/0.05)]">
+                    <h4 class="font-display font-extrabold text-sm uppercase tracking-wider text-[#1A1412] border-b border-[#F2B705]/40 pb-2">
+                        Datos para tu Pedido
+                    </h4>
+
+                    <div>
+                        <label class="block font-mono text-xs font-bold text-[#1A1412] mb-1">Tu Nombre *</label>
+                        <input type="text" id="checkout-name" placeholder="¿A nombre de quién va el pedido?" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F8F7F3] border-2 border-[#F2B705]/60 text-sm focus:outline-none focus:border-[#F20707]">
+                    </div>
+
+                    <div>
+                        <label class="block font-mono text-xs font-bold text-[#1A1412] mb-1">Celular *</label>
+                        <input type="tel" id="checkout-phone" inputmode="tel" placeholder="Ej: 300 123 4567" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F8F7F3] border-2 border-[#F2B705]/60 text-sm focus:outline-none focus:border-[#F20707]">
+                    </div>
+
+                    <!-- Tipo de Retiro -->
+                    <div>
+                        <label class="block font-mono text-xs font-bold text-[#1A1412] mb-1.5">Tipo de entrega *</label>
+                        <div class="grid grid-cols-2 gap-2">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="delivery-type" value="Domicilio" checked onchange="toggleCheckoutAddress()" class="peer hidden">
+                                <div class="text-center py-2.5 px-2 rounded-xl border-2 border-[#F2B705]/60 peer-checked:bg-[#F20707] peer-checked:border-[#F20707] peer-checked:text-[#F8F7F3] text-xs font-bold transition-all">
+                                    <i class="fa-solid fa-motorcycle mr-1"></i> Domicilio
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="delivery-type" value="Retiro en punto físico" onchange="toggleCheckoutAddress()" class="peer hidden">
+                                <div class="text-center py-2.5 px-2 rounded-xl border-2 border-[#F2B705]/60 peer-checked:bg-[#F20707] peer-checked:border-[#F20707] peer-checked:text-[#F8F7F3] text-xs font-bold transition-all">
+                                    <i class="fa-solid fa-store mr-1"></i> Recoger en Sede
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Dirección (visible si es Domicilio) -->
+                    <div id="checkout-address-group">
+                        <label class="block font-mono text-xs font-bold text-[#1A1412] mb-1">Dirección de entrega en Medellín *</label>
+                        <input type="text" id="checkout-address" placeholder="Ej: Calle 35 #80-15, Apto 302, Laureles" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F8F7F3] border-2 border-[#F2B705]/60 text-sm focus:outline-none focus:border-[#F20707]">
+                    </div>
+
+                    <!-- Método de Pago -->
+                    <div>
+                        <label class="block font-mono text-xs font-bold text-[#1A1412] mb-1.5">Método de pago *</label>
+                        <div class="grid grid-cols-3 gap-2">
+                            <label class="cursor-pointer">
+                                <input type="radio" name="payment-method" value="Efectivo" checked class="peer hidden">
+                                <div class="text-center py-2 px-1 rounded-xl border-2 border-[#F2B705]/60 peer-checked:bg-[#F2B705] peer-checked:border-[#F2B705] peer-checked:text-[#1A1412] text-xs font-bold transition-all">
+                                    💵 Efectivo
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="payment-method" value="Transferencia" class="peer hidden">
+                                <div class="text-center py-2 px-1 rounded-xl border-2 border-[#F2B705]/60 peer-checked:bg-[#F2B705] peer-checked:border-[#F2B705] peer-checked:text-[#1A1412] text-xs font-bold transition-all">
+                                    📲 Transfer.
+                                </div>
+                            </label>
+                            <label class="cursor-pointer">
+                                <input type="radio" name="payment-method" value="Tarjeta" class="peer hidden">
+                                <div class="text-center py-2 px-1 rounded-xl border-2 border-[#F2B705]/60 peer-checked:bg-[#F2B705] peer-checked:border-[#F2B705] peer-checked:text-[#1A1412] text-xs font-bold transition-all">
+                                    💳 Tarjeta
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Carrito: Total Dinámico y Botón WhatsApp -->
+            <div class="bg-[#F8F7F3] p-5 border-t border-[#F2B705]/50 space-y-3">
+                <div class="flex items-center justify-between">
+                    <span class="font-display font-bold text-[#1A1412]">Total a Pagar:</span>
+                    <span id="cart-total-amount" class="font-display font-extrabold text-2xl text-[#F20707]">$0</span>
+                </div>
+                <button onclick="checkoutToWhatsApp()" class="btn-mario w-full bg-[#F20707] hover:bg-[#F2B705] hover:text-[#1A1412] text-[#F8F7F3] font-display font-bold py-4 rounded-2xl shadow-lg flex items-center justify-center gap-2.5 text-base">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>Enviar Pedido a WhatsApp</span>
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Notificación Toast Flotante -->
+    <div id="toast-notification" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 hidden bg-[#F8F7F3] text-[#1A1412] px-5 py-3 rounded-full shadow-2xl border-2 border-[#F2B705] items-center gap-3 text-sm font-bold">
+        <i class="fa-solid fa-circle-check text-[#F20707] text-lg"></i>
+        <span id="toast-message">Producto agregado</span>
+    </div>
+
+    <!-- Botón Flotante de WhatsApp Directo -->
+    <a href="https://wa.me/573126428844?text=Hola%20Mario's%20Pizza!%20Quisiera%20hacer%20una%20consulta." target="_blank" rel="noopener noreferrer" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white border-2 border-[#F8F7F3] shadow-2xl flex items-center justify-center text-2xl hover:scale-110 transition-transform" aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- FOOTER CORPORATIVO (Fondo Marfil #F8F7F3 con borde Amarillo #F2B705 y detalles Rojos #F20707) -->
+    <footer class="bg-[#F8F7F3] text-[#1A1412] pt-16 pb-10 border-t-4 border-[#F20707]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-[#F2B705]/50">
+            <div class="space-y-3">
+                <span class="font-display font-extrabold text-2xl text-[#F20707]">MARIO'S PIZZA</span>
+                <p class="text-sm text-[#1A1412]/80 leading-relaxed">Desde 1998 horneando tradición, sabor artesanal y borde relleno de queso en Medellín.</p>
+                <div class="flex gap-3 pt-2">
+                    <a href="https://www.instagram.com/jasespizza/?hl=es" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F2B705]/25 border border-[#F2B705] hover:bg-[#F20707] hover:text-[#F8F7F3] flex items-center justify-center text-[#1A1412] transition-colors" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/jasespizza/?locale=es_LA" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F2B705]/25 border border-[#F2B705] hover:bg-[#F20707] hover:text-[#F8F7F3] flex items-center justify-center text-[#1A1412] transition-colors" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/573126428844" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F2B705]/25 border border-[#F2B705] hover:bg-[#F20707] hover:text-[#F8F7F3] flex items-center justify-center text-[#1A1412] transition-colors" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="font-display font-bold text-[#1A1412] mb-4">Navegación</h4>
+                <ul class="space-y-2 text-sm text-[#1A1412]/85">
+                    <li><a href="index.html" class="hover:text-[#F20707] font-medium transition-colors">Inicio</a></li>
+                    <li><a href="menu.html" class="hover:text-[#F20707] font-medium transition-colors">Menú & Promociones</a></li>
+                    <li><a href="nosotros.html" class="hover:text-[#F20707] font-medium transition-colors">Nuestra Historia & Galería</a></li>
+                    <li><a href="reservas.html" class="hover:text-[#F20707] font-medium transition-colors">Reservar Mesa & Eventos</a></li>
+                    <li><a href="contacto.html" class="hover:text-[#F20707] font-medium transition-colors">Contacto - PQRS</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-display font-bold text-[#1A1412] mb-4">Horarios & Sede</h4>
+                <ul class="space-y-2 text-sm text-[#1A1412]/85">
+                    <li><i class="fa-solid fa-location-dot text-[#F20707] mr-2"></i>Tv. 39B #74-39, Laureles, Medellín</li>
+                    <li><i class="fa-regular fa-clock text-[#F20707] mr-2"></i>Domingo a Domingo: 12:00 m – 10:00 pm</li>
+                    <li><i class="fa-solid fa-phone text-[#F20707] mr-2"></i>312 642 8844</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-display font-bold text-[#1A1412] mb-4">Garantía Mario's</h4>
+                <div class="bg-[#F2B705]/20 p-4 rounded-2xl border-2 border-[#F2B705] space-y-2">
+                    <p class="font-display font-bold text-[#F20707] text-sm">⚡ 30 Minutos o Gratis</p>
+                    <p class="text-xs text-[#1A1412]/85">En domicilios confirmados dentro de nuestra zona de cobertura en Laureles. ¡15 min en mesa!</p>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 flex flex-col sm:flex-row justify-between items-center text-xs font-mono text-[#1A1412]/65 gap-2">
+            <span>© 2026 Mario's Pizza Medellín. Todos los derechos reservados.</span>
+            <span>Hecho con pasión artesanal desde 1998.</span>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         LÓGICA DE NEGOCIO Y DATOS
+    ====================================================================== -->
+    <script src="js/main.js"></script>
+</body>
+</html>
