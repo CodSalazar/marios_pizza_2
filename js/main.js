@@ -83,7 +83,7 @@
                 desc: '1 Pizza Small (25 cm) a elección + 2 Gaseosas personales. ¡El antojo se comparte!',
                 price: 45000,
                 badge: 'Ideal para 2',
-                img: 'assets/images/Promo 1 prueba 2.jpg'
+                img: 'assets/images/Promo 1 prueba 2.png'
             },
             {
                 id: 'promo-2',
@@ -92,7 +92,7 @@
                 desc: '1 Pizza Grande (45 cm) a elección + 1 Gaseosa 1.5 litros. ¡Que nadie se quede sin su porción!',
                 price: 85000,
                 badge: 'Más Vendida',
-                img: 'assets/images/promo 2 prueba.jpg'
+                img: 'assets/images/promo 2 prueba.png'
             },
             {
                 id: 'promo-3',
@@ -101,7 +101,7 @@
                 desc: '1 Pizza Medium (35 cm) a elección + 1 Pasta gratinada + 2 Gaseosas personales.',
                 price: 95000,
                 badge: 'Pizza + Pasta',
-                img: 'assets/images/Promo 3 prueba.jpg'
+                img: 'assets/images/Promo 3 prueba.png'
             },
             {
                 id: 'promo-4',
@@ -110,7 +110,7 @@
                 desc: '1 Pizza Mega Grande (50 cm) a elección + 1 Porción de Maicitos con pollo y tocineta + 1 Gaseosa 1.5L.',
                 price: 125000,
                 badge: 'Para Celebrar',
-                img: 'assets/images/Promo 4 prueba.jpg'
+                img: 'assets/images/Promo 4 prueba.png'
             }
         ];
 
